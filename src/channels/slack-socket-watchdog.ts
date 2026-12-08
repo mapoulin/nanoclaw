@@ -10,7 +10,7 @@
  * client has been disconnected for longer than the grace period, so systemd
  * (Restart=always) starts a fresh process with a new socket.
  *
- * Lives in its own file (imported from the channel barrel) so refreshing the
+ * Lives in its own file (imported from src/modules/index.ts) so refreshing the
  * upstream Slack payload (/add-slack) doesn't overwrite it.
  */
 import { SocketModeClient } from '@slack/socket-mode';

@@ -25,3 +25,8 @@ import './permissions/index.js';
 import './agent-to-agent/index.js';
 import './self-mod/index.js';
 import './community-portal/index.js';
+
+// Fork customization: Slack Socket Mode watchdog. Imported here rather than
+// from the channel barrel, because /update-nanoclaw treats every channel-barrel
+// import as an installed /add-<name> channel skill to refresh.
+import '../channels/slack-socket-watchdog.js';
